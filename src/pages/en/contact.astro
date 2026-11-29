@@ -9,8 +9,8 @@ const path = route('contact', lang);
 const description = 'Write to the publisher of Home Insurance ZIP about a premium, a nonrenewal rate or a source. E-mail only: no quote, no advice on your own policy, nothing passed on.';
 ---
 <PageLayout title="Contact Home Insurance ZIP: corrections to a figure or a source" description={description} lang={lang} noindex={true} jsonLd={[contactPageSchema({ name: 'Contact', description, path, lang })]} breadcrumbs={[{ label: 'Contact' }]} showAuthor={false}>
+  <header class="mb-6"><h1 class="font-serif text-3xl font-bold text-navy-900 md:text-4xl">Contact</h1></header>
   <div class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>Contact</h1>
     <p>By e-mail: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. No form and no phone line. Insurance pages that ask for your address usually sell it to agents; this one keeps nothing.</p>
     <h2>Messages that help</h2>
     <ul>

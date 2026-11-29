@@ -12,8 +12,8 @@ const title = 'Home insurance data publisher: who runs Home Insurance ZIP';
 const description = 'Home Insurance ZIP is published by Radif Partners from the Treasury ZIP code file: premiums paid, nonrenewals and claims, 2018 to 2022. No policy sold, no form.';
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[profilePageSchema({ path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path }])]} breadcrumbs={[{ label: 'About' }]}>
+  <header class="mb-6"><h1 class="font-serif text-3xl font-bold text-navy-900 md:text-4xl">Home Insurance ZIP: who publishes the data</h1></header>
   <article class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>Home Insurance ZIP: who publishes the data</h1>
     <p>Home Insurance ZIP publishes home insurance data from public sources only. {AUTHOR_DESC.en}</p>
     <h2>Why this site exists</h2>
     <p>Search for the cost of homeowners insurance and you get averages that disagree by a thousand dollars, built from sample quotes for an invented house, followed by a form that asks for your phone number. In January 2025 the Treasury published what insurers actually wrote, ZIP code by ZIP code, for five years, along with how often they declined to renew. That file answers the question for real policies, and it deserved a plain lookup.</p>

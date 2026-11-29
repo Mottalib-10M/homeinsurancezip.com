@@ -196,3 +196,7 @@ main > div:has(> nav[aria-label]):has(+ div > header > h1, + div > article > hea
 }
 /* puces de questions sous le titre : bandeau en pleine largeur (bande blanche à droite et dessous) */
 main header:has(> h1) + nav[data-chrome] { box-shadow:0 0 0 100vmax var(--charte-forte); clip-path:inset(0 -100vmax -4rem); }
+/* Bouton du menu ouvert ou survolé : le fond clair d'origine (hover:bg-navy-50) restait sous un texte blanc (contraste 1,0) -> voile blanc léger */
+header nav[aria-label] :is(a,button):hover:not(.nav-dropdown-panel *):not(#mobile-menu *), header nav[aria-label] :is(.nav-dropdown-trigger[aria-expanded="true"], #mobile-menu-toggle[aria-expanded="true"]) { background:rgba(255,255,255,.16) !important; }
+/* Simulateur à deux colonnes : la colonne courte suit la lecture au lieu de laisser un grand vide dessous (300 à 440 px). Écran assez haut seulement. */
+@media (min-width: 1024px) and (min-height: 720px) { main :is([data-outil], [data-mini]) .grid > :is(form, [data-resultat]) { position: sticky; top: 6rem; align-self: start; } }
