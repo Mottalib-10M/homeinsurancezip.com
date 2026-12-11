@@ -10,7 +10,8 @@ export const CURRENCY = 'USD';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026';
-export const LAST_UPDATED = '2026-11-07';
+// Date tirée de git par scripts/date-maj.mjs (prebuild), MASTERFACTORY IV.8.2.
+export { date as LAST_UPDATED } from './date-maj.json';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"en": "Independent publisher of homeowners insurance figures drawn from the Treasury's ZIP code data release"};
 export const AUTHOR_DESC: Record<string, string> = {"en": "Radif Partners reads the ZIP code workbook that the Treasury's Federal Insurance Office published in January 2025 and turns it into answers for one address: what homeowners there paid per policy from 2018 to 2022, how often policies were not renewed, how often claims were paid and how large they were. Each figure names its spreadsheet, its year and its limits. Radif Partners is not an insurer, an agent or a broker, sells no policy and asks for no contact details."};
